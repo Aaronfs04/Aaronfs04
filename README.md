@@ -1,18 +1,4 @@
-<h1 align="center">Hi 👋, I'm Aaron</h1>
-<h3 align="center">A passionate Fullstack, AI developer from Indonesia</h3>
-
-- 🔭 I’m currently working on [Linear-Studio](https://halolinear.com)
-
-- 🌱 I’m currently learning **Docker, Laravel, Tailwind, PHP**
-
-- 👨‍💻 All of my projects are available at [aaronfaustine.vercel.app](https://aaronfaustine.vercel.app/)
-
-- 📫 How to reach me **aaronf.suryanto@gmail.com**
-
-- 📄 Know about my experiences [my_cv](https://drive.google.com/file/d/1DCXdnmH41DVZKAGPJ-qoJwd8f--rczE5/view?usp=sharing)
-
-- ⚡ Fun fact **I am a really, i mean really talkative person**
-
+ 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://www.linkedin.com/in/aaron-faustine-0802173a8/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aaron faustine" height="30" width="40" /></a>
